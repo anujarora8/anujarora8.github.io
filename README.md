@@ -1,6 +1,6 @@
 # anujarora8.github.io
 
-Personal site for **Anuj Arora** — built as a parody **2007-era Facebook profile**.
+parody **2007-era Facebook profile**.
 
 🔗 Live: **https://anujarora8.github.io/**
 
